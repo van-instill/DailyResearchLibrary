@@ -1,6 +1,6 @@
 {
-  "generated_at": "Fri, 20 Nov 2026 07:54:42 +0000",
-  "generated_at_iso": "2026-11-20T07:54:42.226933+00:00",
+  "generated_at": "Fri, 27 Nov 2026 09:19:46 +0000",
+  "generated_at_iso": "2026-11-27T09:19:46.470690+00:00",
   "config_source": "file",
   "data_kind": "daily",
   "topics": [
@@ -766,6 +766,92 @@
       ]
     },
     {
+      "id": "2606.20145v2",
+      "source": "arXiv",
+      "title": "Volatility Forecasts with Market Trends",
+      "authors": [
+        "Sara A. Safari",
+        "Christoph Schmidhuber"
+      ],
+      "summary": "We show how volatility forecasts for financial markets can be refined by accounting for the current trends in these markets. Empirically, volatilities tend to increase day after day in times of strong up- or down-trends. This effect is particularly pronounced during down-trends. We find that it can accurately be modeled by including quadratic polynomials of the current trend strength as explanatory factors. Such factors can improve the predictive power of a wide range of volatility models, ranging from linear EWMA-based models over GARCH models and range-based models to stochastic volatility models. Our results are based on a robust statistical analysis of three decades of daily futures prices across equity-, bond-, FX- and commodity markets.",
+      "published": "2026-06-18T12:07:48Z",
+      "updated": "2026-11-25T12:30:26Z",
+      "paper_url": "http://arxiv.org/abs/2606.20145v2",
+      "pdf_url": "https://arxiv.org/pdf/2606.20145v2",
+      "categories": [
+        "q-fin.ST",
+        "cond-mat.stat-mech",
+        "physics.data-an",
+        "q-fin.MF",
+        "q-fin.RM"
+      ],
+      "seed_topic": "volatility_highfreq",
+      "matches": [
+        {
+          "topic_id": "volatility_highfreq",
+          "topic_name": "波动率建模与高频计量",
+          "score": 0.92,
+          "level": "high",
+          "reason": "AI 判定：趋势因子改进GARCH与SV波动率预测，多市场实证；关键词命中：GARCH、stochastic volatility",
+          "keyword_hits": [
+            "GARCH",
+            "stochastic volatility"
+          ],
+          "mechanical_score": 0.283,
+          "llm_score": 92.0,
+          "llm_source": "llm",
+          "applied": true,
+          "llm_reason": "直接涉及 GARCH 与随机波动率模型的波动率预测改进，属波动率建模核心议题。"
+        }
+      ],
+      "best_match": {
+        "topic_id": "volatility_highfreq",
+        "topic_name": "波动率建模与高频计量",
+        "score": 0.92,
+        "level": "high",
+        "reason": "$\\text{AI}$ 判定：趋势因子改进$\\text{GARCH}$与$\\text{SV}$波动率预测，多市场实证；关键词命中：$\\text{GARCH}$、stochastic volatility",
+        "keyword_hits": [
+          "GARCH",
+          "stochastic volatility"
+        ],
+        "mechanical_score": 0.283,
+        "llm_score": 92.0,
+        "llm_source": "llm",
+        "applied": true,
+        "llm_reason": "直接涉及 $\\text{GARCH}$ 与随机波动率模型的波动率预测改进，属波动率建模核心议题。"
+      },
+      "first_seen_at": "2026-11-27T09:19:46.470690+00:00",
+      "last_seen_at": "2026-11-27T09:19:46.470690+00:00",
+      "retained_from_previous_run": false,
+      "weekly_period": "2026-W48",
+      "is_new_this_week": true,
+      "chinese_summary": {
+        "problem": "论文要解决的问题是：如何通过考虑金融市场当前趋势来改进波动率预测。",
+        "method": "论文将当前趋势强度的二次多项式作为解释因子纳入模型，并称该因子可提升从基于 $\\text{EWMA}$ 的线性模型、$\\text{GARCH}$ 模型、基于极差的模型到随机波动率模型等广泛波动率模型的预测能力；结果基于对三十年日度期货价格的稳健统计分析，覆盖股票、债券、外汇和商品市场。",
+        "innovation": "论文声称的贡献是：通过纳入当前趋势强度的二次多项式作为解释因子来改进波动率预测；摘要称该因子能提升从基于 $\\text{EWMA}$ 的线性模型、$\\text{GARCH}$ 模型、基于极差的模型到随机波动率模型等广泛波动率模型的预测能力。",
+        "conclusion": "摘要指出，在强上涨或强下跌趋势时期，波动率倾向于逐日上升，这一效应在下跌趋势期间尤为明显；摘要称该效应可通过纳入当前趋势强度的二次多项式作为解释因子来准确建模。",
+        "abstract_zh": "我们展示如何通过考虑金融市场当前趋势来改进这些市场的波动率预测。经验上，在强上涨或强下跌趋势时期，波动率倾向于逐日上升。这一效应在下跌趋势期间尤为明显。我们发现，通过纳入当前趋势强度的二次多项式作为解释因子，可以准确地对它建模。此类因子可以提升广泛波动率模型的预测能力，从基于 $\\text{EWMA}$ 的线性模型，到 $\\text{GARCH}$ 模型和基于极差的模型，再到随机波动率模型。我们的结果基于对三十年日度期货价格的稳健统计分析，覆盖股票、债券、外汇和商品市场。",
+        "evidence": "Such factors can improve the predictive power of a wide range of volatility models, ranging from linear EWMA-based models over GARCH models and range-based models to stochastic volatility models.",
+        "why_relevant": "直接涉及 $\\text{GARCH}$ 与随机波动率模型的波动率预测改进，属波动率建模核心议题。",
+        "v": 4
+      },
+      "author_institutions": [
+        {
+          "name": "Sara A. Safari",
+          "insts": [
+            "University of Zurich",
+            "ZHAW Zurich University of Applied Sciences"
+          ]
+        },
+        {
+          "name": "Christoph Schmidhuber",
+          "insts": [
+            "ZHAW Zurich University of Applied Sciences"
+          ]
+        }
+      ]
+    },
+    {
       "id": "2504.09380v2",
       "source": "arXiv",
       "title": "Unified GARCH-Recurrent Neural Network in Financial Volatility Forecasting",
@@ -843,6 +929,100 @@
           "name": "Zhenyu Cui",
           "insts": [
             "Stevens Institute of Technology"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2411.17136v3",
+      "source": "arXiv",
+      "title": "Financial Volatility and Risk Forecasting Incorporating a Larger Number of Realized Measures",
+      "authors": [
+        "Qianli Zhao",
+        "Chao Wang",
+        "Richard Gerlach",
+        "Giuseppe Storti",
+        "Lingxiang Zhang"
+      ],
+      "summary": "High-frequency data have led to the development of numerous realized volatility measures, while standard Realized GARCH models typically rely on a single measure. This paper proposes three approaches to incorporate information from multiple realized measures within the Realized GARCH framework. First, we develop an autoencoder-enhanced Realized GARCH model that constructs a synthetic realized measure through nonlinear dimensionality reduction. Second, we propose a linear weighted Realized GARCH model that jointly estimates convex aggregation weights and model parameters. Third, we introduce a functional weighted Realized GARCH model based on parsimonious Beta weighting functions. Using approximately 22 years of data for 29 international equity indices, we evaluate the proposed methods in volatility, Value-at-Risk, and Expected Shortfall forecasting. Compared with benchmark models based on single realized measures, equal weighting, and linear dimension reduction, the proposed methods consistently deliver more accurate volatility and risk forecasts.",
+      "published": "2024-11-26T06:05:44Z",
+      "updated": "2026-11-21T14:02:47Z",
+      "paper_url": "http://arxiv.org/abs/2411.17136v3",
+      "pdf_url": "https://arxiv.org/pdf/2411.17136v3",
+      "categories": [
+        "q-fin.RM",
+        "cs.LG",
+        "econ.EM"
+      ],
+      "seed_topic": "risk_extreme",
+      "matches": [
+        {
+          "topic_id": "volatility_highfreq",
+          "topic_name": "波动率建模与高频计量",
+          "score": 0.92,
+          "level": "high",
+          "reason": "AI 判定：多已实现测度融入Realized GARCH，做波动率与VaR/ES预测，29个股指实证；关键词命中：realized volatility、GARCH、high-frequency data",
+          "keyword_hits": [
+            "realized volatility",
+            "GARCH",
+            "high-frequency data"
+          ],
+          "mechanical_score": 0.417,
+          "llm_score": 92.0,
+          "llm_source": "llm",
+          "applied": true,
+          "llm_reason": "直接研究多已实现测度融入 Realized GARCH 并做波动率与风险预测。"
+        }
+      ],
+      "best_match": {
+        "topic_id": "volatility_highfreq",
+        "topic_name": "波动率建模与高频计量",
+        "score": 0.92,
+        "level": "high",
+        "reason": "$\\text{AI}$ 判定：多已实现测度融入Realized $\\text{GARCH}$，做波动率与$\\text{VaR}$/$\\text{ES}$预测，$29$个股指实证；关键词命中：realized volatility、$\\text{GARCH}$、high-frequency data",
+        "keyword_hits": [
+          "realized volatility",
+          "GARCH",
+          "high-frequency data"
+        ],
+        "mechanical_score": 0.417,
+        "llm_score": 92.0,
+        "llm_source": "llm",
+        "applied": true,
+        "llm_reason": "直接研究多已实现测度融入 Realized $\\text{GARCH}$ 并做波动率与风险预测。"
+      },
+      "first_seen_at": "2026-11-27T09:19:46.470690+00:00",
+      "last_seen_at": "2026-11-27T09:19:46.470690+00:00",
+      "retained_from_previous_run": false,
+      "weekly_period": "2026-W48",
+      "is_new_this_week": true,
+      "chinese_summary": {
+        "problem": "标准 Realized $\\text{GARCH}$ 模型通常只依赖单一已实现测度，而高频数据已催生出众多已实现波动率测度，因此需要解决如何在 Realized $\\text{GARCH}$ 框架内纳入多个已实现测度信息的问题。",
+        "method": "论文在 Realized $\\text{GARCH}$ 框架下提出三种方法：一是自编码器增强的 Realized $\\text{GARCH}$ 模型，通过非线性降维构造合成已实现测度；二是线性加权 Realized $\\text{GARCH}$ 模型，联合估计凸聚合权重与模型参数；三是基于简约 Beta 权重函数的函数加权 Realized $\\text{GARCH}$ 模型。实证使用 $29$ 个国际股票指数约 $22$ 年的数据，评估波动率、Value-at-Risk 与 Expected Shortfall 预测。",
+        "innovation": "在 Realized $\\text{GARCH}$ 框架内提出三种纳入多个已实现测度信息的方法：自编码器增强方法通过非线性降维构造合成已实现测度；线性加权方法联合估计凸聚合权重与模型参数；函数加权方法基于简约 Beta 权重函数。",
+        "conclusion": "与基于单一已实现测度、等权重和线性降维的基准模型相比，所提方法在波动率与风险预测上持续给出更准确的预测。",
+        "abstract_zh": "高频数据促成了众多已实现波动率测度的发展，而标准 Realized $\\text{GARCH}$ 模型通常依赖单一测度。本文提出三种在 Realized $\\text{GARCH}$ 框架内纳入多个已实现测度信息的方法。第一，我们开发了一个自编码器增强的 Realized $\\text{GARCH}$ 模型，通过非线性降维构造合成已实现测度。第二，我们提出了一个线性加权 Realized $\\text{GARCH}$ 模型，联合估计凸聚合权重与模型参数。第三，我们引入了一个基于简约 Beta 权重函数的函数加权 Realized $\\text{GARCH}$ 模型。使用 $29$ 个国际股票指数约 $22$ 年的数据，我们在波动率、Value-at-Risk 与 Expected Shortfall 预测中评估所提方法。与基于单一已实现测度、等权重和线性降维的基准模型相比，所提方法在波动率与风险预测上持续给出更准确的预测。",
+        "evidence": "Compared with benchmark models based on single realized measures, equal weighting, and linear dimension reduction, the proposed methods consistently deliver more accurate volatility and risk forecasts.",
+        "why_relevant": "直接研究多已实现测度融入 Realized $\\text{GARCH}$ 并做波动率与风险预测。",
+        "v": 4
+      },
+      "author_institutions": [
+        {
+          "name": "Qianli Zhao",
+          "insts": [
+            "The University of Sydney"
+          ]
+        },
+        {
+          "name": "Chao Wang",
+          "insts": [
+            "The University of Sydney"
+          ]
+        },
+        {
+          "name": "Richard Gerlach",
+          "insts": [
+            "The University of Sydney"
           ]
         }
       ]
@@ -1096,6 +1276,88 @@
           "insts": [
             "The University of Tokyo"
           ]
+        }
+      ]
+    },
+    {
+      "id": "2607.05291v2",
+      "source": "arXiv",
+      "title": "Forecasting Realized Volatility with Time Series Foundation Models: A Comparison with Econometric Benchmarks",
+      "authors": [
+        "Alessio Brini"
+      ],
+      "summary": "Time series foundation models (TSFMs) are pretrained on large collections of series and forecast a new series without being trained on it. We compare nine TSFMs, used in this zero-shot setting, with eight econometric models, including the Heterogeneous Autoregressive (HAR) family. We forecast the realized volatility of 50 assets in equities, currencies and futures from the VOLARE dataset one, five and 22 days ahead, and compare the forecasts with pairwise and multi-model tests. The foundation models do not outperform the econometric benchmarks as a class. Only Tiny Time Mixers (TTM), the smallest of them, has a lower average QLIKE loss than the logarithmic HAR (Log-HAR) at every tested horizon, by a narrow margin. For most assets, the Model Confidence Set (MCS) contains TTM together with Log-HAR and several other models. Accuracy differs far more across the foundation models than between the best of them and Log-HAR, so which foundation model one chooses matters more than whether one uses a foundation model or an econometric one. For an investor who targets a constant volatility, TTM's edge is worth a few basis points a year before trading costs. Since TTM and Log-HAR make different errors, their equal-weight average matches the best single model and enters the MCS for nearly every asset.",
+      "published": "2026-07-06T16:30:41Z",
+      "updated": "2026-11-20T16:11:24Z",
+      "paper_url": "http://arxiv.org/abs/2607.05291v2",
+      "pdf_url": "https://arxiv.org/pdf/2607.05291v2",
+      "categories": [
+        "q-fin.ST",
+        "econ.EM"
+      ],
+      "seed_topic": "risk_extreme",
+      "matches": [
+        {
+          "topic_id": "volatility_highfreq",
+          "topic_name": "波动率建模与高频计量",
+          "score": 0.9,
+          "level": "high",
+          "reason": "AI 判定：时序基础模型预测已实现波动率，与HAR等计量基准对比，50资产实证；关键词命中：realized volatility",
+          "keyword_hits": [
+            "realized volatility"
+          ],
+          "mechanical_score": 0.3,
+          "llm_score": 90.0,
+          "llm_source": "llm",
+          "applied": true,
+          "llm_reason": "直接比较时序基础模型与HAR族在已实现波动率预测上的表现，属于波动率预测前沿。"
+        }
+      ],
+      "best_match": {
+        "topic_id": "volatility_highfreq",
+        "topic_name": "波动率建模与高频计量",
+        "score": 0.9,
+        "level": "high",
+        "reason": "$\\text{AI}$ 判定：时序基础模型预测已实现波动率，与$\\text{HAR}$等计量基准对比，$50$资产实证；关键词命中：realized volatility",
+        "keyword_hits": [
+          "realized volatility"
+        ],
+        "mechanical_score": 0.3,
+        "llm_score": 90.0,
+        "llm_source": "llm",
+        "applied": true,
+        "llm_reason": "直接比较时序基础模型与$\\text{HAR}$族在已实现波动率预测上的表现，属于波动率预测前沿。"
+      },
+      "first_seen_at": "2026-11-27T09:19:46.470690+00:00",
+      "last_seen_at": "2026-11-27T09:19:46.470690+00:00",
+      "retained_from_previous_run": false,
+      "weekly_period": "2026-W48",
+      "is_new_this_week": true,
+      "chinese_summary": {
+        "problem": "论文要解决的问题是：在零样本设定下，时间序列基础模型（$\\text{TSFMs}$）能否在已实现波动率预测上超越计量经济学基准模型。",
+        "method": "论文比较了九个在零样本设定下使用的时间序列基础模型与八个计量经济学模型（包括异质自回归（$\\text{HAR}$）族）。使用 $\\text{VOLARE}$ 数据集，对股票、货币和期货中的 $50$ 个资产的已实现波动率进行提前 $1$ 天、$5$ 天和 $22$ 天的预测，并用成对检验和多模型检验比较预测结果。",
+        "innovation": "论文将九个时间序列基础模型在零样本设定下用于已实现波动率预测，并与八个计量经济学模型（包括 $\\text{HAR}$ 族）进行系统比较；使用 $\\text{VOLARE}$ 数据集中 $50$ 个资产在 $1$ 天、$5$ 天和 $22$ 天三个预测期限上的数据，通过成对检验和多模型检验评估预测性能。",
+        "conclusion": "基础模型作为一个类别并未超越计量经济学基准；只有其中最小的 Tiny Time Mixers ($\\text{TTM}$) 在所有测试期限上的平均 $\\text{QLIKE}$ 损失低于对数 $\\text{HAR}$ (Log-$\\text{HAR}$)，但优势幅度很小。",
+        "abstract_zh": "时间序列基础模型（$\\text{TSFMs}$）在大量序列集合上预训练，无需在新序列上训练即可对其进行预测。我们在这种零样本设定下比较了九个 $\\text{TSFMs}$ 与八个计量经济学模型，包括异质自回归（$\\text{HAR}$）族。我们预测 $\\text{VOLARE}$ 数据集中股票、货币和期货中 $50$ 个资产的已实现波动率，提前一天、五天和 $22$ 天，并用成对检验和多模型检验比较预测结果。基础模型作为一个类别并未超越计量经济学基准。只有其中最小的 Tiny Time Mixers ($\\text{TTM}$)，在所有测试期限上的平均 $\\text{QLIKE}$ 损失低于对数 $\\text{HAR}$ (Log-$\\text{HAR}$)，但优势幅度很小。对于大多数资产，模型置信集（$\\text{MCS}$）包含 $\\text{TTM}$ 以及 Log-$\\text{HAR}$ 和其他几个模型。基础模型之间的准确度差异远大于其中最佳者与 Log-$\\text{HAR}$ 之间的差异，因此选择哪个基础模型比是否使用基础模型还是计量经济学模型更重要。对于目标为恒定波动率的投资者，$\\text{TTM}$ 的优势在交易成本前每年价值几个基点。由于 $\\text{TTM}$ 和 Log-$\\text{HAR}$ 产生不同的误差，它们的等权重平均匹配最佳单一模型，并在几乎每个资产上进入 $\\text{MCS}$。",
+        "evidence": "Only Tiny Time Mixers (TTM), the smallest of them, has a lower average QLIKE loss than the logarithmic HAR (Log-HAR) at every tested horizon, by a narrow margin.",
+        "why_relevant": "直接比较时序基础模型与$\\text{HAR}$族在已实现波动率预测上的表现，属于波动率预测前沿。",
+        "v": 4
+      },
+      "author_institutions": [
+        {
+          "name": "Alessio Brini",
+          "insts": [
+            "Duke University"
+          ]
+        }
+      ],
+      "author_schools": [
+        {
+          "i": 0,
+          "name": "Alessio Brini",
+          "school": "Duke",
+          "school_zh": "杜克大学",
+          "inst": "Duke University"
         }
       ]
     },
@@ -1509,6 +1771,76 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2611.28524v1",
+      "source": "arXiv",
+      "title": "Modeling Joint Tail Risk and Dependence for Cryptocurrencies via a Copula-Based Semiparametric Framework",
+      "authors": [
+        "Cathy W. S. Chen",
+        "Takaaki Koike",
+        "Aaron E. P. Lin"
+      ],
+      "summary": "This study proposes a Bayesian copula-based bivariate semiparametric framework for jointly forecasting Value-at-Risk (VaR) and Expected Shortfall (ES) while modeling cross-asset tail dependence. The marginal dynamics are specified using four ES-CAViaR-type models, including extensions incorporating Rogers-Satchell and Garman-Klass volatility measures. To construct the copula inputs, we use the empirical ranks of standardized residuals, which depend on the marginal parameters, thereby linking marginal tail dynamics and dependence modeling without requiring fully specified marginal distributions. Clayton and BB1 copulas are considered, and adaptive Markov chain Monte Carlo methods are used for estimation and joint tail-risk forecasting. A simulation study under a DCC-GARCH-$t$ data-generating process evaluates the finite-sample forecasting performance of the proposed framework. Using Bitcoin and Ethereum data, we evaluate one-step-ahead forecasts from 2020 to 2025 through a rolling-window forecasting scheme and compare the proposed models with Bayesian DCC-GARCH-N and DCC-GARCH-$t$ benchmarks. Rolling copula estimates also reveal time-varying asymmetry in Bitcoin-Ethereum tail dependence, with lower-tail dependence remaining higher than upper-tail dependence for most of the period. The proposed framework delivers competitive forecasting performance for both marginal and joint tail risk.",
+      "published": "2026-11-21T03:21:51Z",
+      "updated": "2026-11-21T03:21:51Z",
+      "paper_url": "http://arxiv.org/abs/2611.28524v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.28524v1",
+      "categories": [
+        "q-fin.ST"
+      ],
+      "seed_topic": "risk_extreme",
+      "matches": [
+        {
+          "topic_id": "risk_extreme",
+          "topic_name": "风险测度与尾部风险",
+          "score": 0.88,
+          "level": "high",
+          "reason": "AI 判定：Copula半参数联合尾部风险，VaR/ES预测，比特币以太坊实证；关键词命中：expected shortfall、tail risk、copula",
+          "keyword_hits": [
+            "expected shortfall",
+            "tail risk",
+            "copula"
+          ],
+          "mechanical_score": 0.472,
+          "llm_score": 88.0,
+          "llm_source": "llm",
+          "applied": true,
+          "llm_reason": "直接涉及 VaR/ES 联合预测、Copula 尾部相依与加密货币尾部风险，契合研究方向。"
+        }
+      ],
+      "best_match": {
+        "topic_id": "risk_extreme",
+        "topic_name": "风险测度与尾部风险",
+        "score": 0.88,
+        "level": "high",
+        "reason": "$\\text{AI}$ 判定：Copula半参数联合尾部风险，$\\text{VaR}$/$\\text{ES}$预测，比特币以太坊实证；关键词命中：expected shortfall、tail risk、copula",
+        "keyword_hits": [
+          "expected shortfall",
+          "tail risk",
+          "copula"
+        ],
+        "mechanical_score": 0.472,
+        "llm_score": 88.0,
+        "llm_source": "llm",
+        "applied": true,
+        "llm_reason": "直接涉及 $\\text{VaR}$/$\\text{ES}$ 联合预测、Copula 尾部相依与加密货币尾部风险，契合研究方向。"
+      },
+      "first_seen_at": "2026-11-27T09:19:46.470690+00:00",
+      "last_seen_at": "2026-11-27T09:19:46.470690+00:00",
+      "retained_from_previous_run": false,
+      "weekly_period": "2026-W48",
+      "is_new_this_week": true,
+      "chinese_summary": {
+        "problem": "论文要解决的问题是：在建模跨资产尾部相依性的同时，联合预测在险价值（$\\text{VaR}$）与预期损失（$\\text{ES}$）。",
+        "method": "论文提出一个基于 Copula 的贝叶斯双变量半参数框架。边际动态用四种 $\\text{ES}$-$\\text{CAViaR}$ 型模型设定，其中包括引入 Rogers-Satchell 与 Garman-Klass 波动率测度的扩展；为构造 Copula 输入，使用依赖于边际参数的标准化残差的经验秩，从而在不需要完全指定边际分布的情况下，把边际尾部动态与相依性建模联系起来。论文考虑 Clayton 与 $\\text{BB1}$ Copula，并用自适应马尔可夫链蒙特卡洛方法进行估计与联合尾部风险预测。",
+        "innovation": "论文提出基于 Copula 的贝叶斯双变量半参数框架，用于联合预测 $\\text{VaR}$ 与 $\\text{ES}$，并同时建模跨资产尾部相依性；边际动态采用四种 $\\text{ES}$-$\\text{CAViaR}$ 型模型，其中包括引入 Rogers-Satchell 与 Garman-Klass 波动率测度的扩展；以依赖于边际参数的标准化残差经验秩作为 Copula 输入，从而在不需要完全指定边际分布的情况下，把边际尾部动态与相依性建模联系起来。",
+        "conclusion": "滚动 Copula 估计显示，比特币与以太坊的尾部相依性存在时变不对称性，在大部分时期内，下尾相依性高于上尾相依性；所提出的框架在边际与联合尾部风险两方面都给出了有竞争力的预测表现。",
+        "abstract_zh": "本研究提出一个基于 Copula 的贝叶斯双变量半参数框架，用于在建模跨资产尾部相依性的同时，联合预测在险价值（$\\text{VaR}$）与预期损失（$\\text{ES}$）。边际动态使用四种 $\\text{ES}$-$\\text{CAViaR}$ 型模型设定，其中包括引入 Rogers-Satchell 与 Garman-Klass 波动率测度的扩展。为构造 Copula 输入，我们使用标准化残差经验秩，这些残差依赖于边际参数，从而在不需要完全指定边际分布的情况下，把边际尾部动态与相依性建模联系起来。研究考虑 Clayton 与 $\\text{BB1}$ Copula，并使用自适应马尔可夫链蒙特卡洛方法进行估计与联合尾部风险预测。一项在 $\\text{DCC}$-$\\text{GARCH}$-$t$ 数据生成过程下的模拟研究评估了所提出框架的有限样本预测表现。使用比特币与以太坊数据，我们通过滚动窗口预测方案评估 $2020$ 年至 $2025$ 年的一步向前预测，并将所提出的模型与贝叶斯 $\\text{DCC}$-$\\text{GARCH}$-N 和 $\\text{DCC}$-$\\text{GARCH}$-$t$ 基准进行比较。滚动 Copula 估计还揭示了比特币-以太坊尾部相依性的时变不对称性，在大部分时期内，下尾相依性保持高于上尾相依性。所提出的框架在边际与联合尾部风险两方面都给出了有竞争力的预测表现。",
+        "evidence": "Rolling copula estimates also reveal time-varying asymmetry in Bitcoin-Ethereum tail dependence, with lower-tail dependence remaining higher than upper-tail dependence for most of the period.",
+        "why_relevant": "直接涉及 $\\text{VaR}$/$\\text{ES}$ 联合预测、Copula 尾部相依与加密货币尾部风险，契合研究方向。",
+        "v": 4
+      }
     },
     {
       "id": "2611.15619v1",
@@ -2223,7 +2555,7 @@
       "last_seen_at": "2026-11-17T07:47:10.761289+00:00",
       "retained_from_previous_run": true,
       "weekly_period": "2026-W47",
-      "is_new_this_week": true,
+      "is_new_this_week": false,
       "chinese_summary": {
         "problem": "论文要研究核能与能源相关股票期权是否携带可收割的方差风险溢价。",
         "method": "使用 $\\text{CRSP}$ 与 $\\text{OptionMetrics}$ $2000$-$2024$ 年数据，覆盖 $41$ 个 ticker 标签下的 $49$ 只有期权证券，比较平值隐含波动率与随后 $21$ 个交易日的已实现波动率。构建完全机械化的现金担保短看跌期权组合，每月每标的卖出一份接近 $0.25$ delta、$45$ 天到期的看跌期权，在首次触及半权利金止盈、两倍权利金止损或 $0.50$ delta 止损时退出，并按经验证的报价中间价逐日盯市；采用等权与逆波动率加权。",
@@ -2248,6 +2580,74 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2608.04200v1",
+      "source": "arXiv",
+      "title": "From Financial Sentiment Classification to Return Predictability: A QLoRA Benchmark of Large Language Models",
+      "authors": [
+        "Fusheng Luo"
+      ],
+      "summary": "Financial sentiment classifiers are commonly evaluated against human labels, but strong linguistic performance does not necessarily imply economically useful return predictability. This study separates these questions through two experiments. First, we construct a unified three-class benchmark from five financial text datasets and compare TF--IDF Naive Bayes, off-the-shelf FinBERT and Financial-RoBERTa encoders, zero-shot Qwen2.5-7B, and QLoRA-adapted Qwen2.5-7B, LLaMA3-8B, and Mistral-7B models. Mistral-7B achieves the best test accuracy (0.8840) and macro-F1 (0.8771), while QLoRA raises Qwen2.5's macro-F1 from 0.7274 to 0.8615. An inverse-frequency class-weighted loss does not improve Qwen2.5. Second, we evaluate economic validity on a temporally separate 2019 Benzinga sample containing 10,637 unique headlines and 13,115 headline--stock observations for a fixed S\\&P~100 universe. Model probabilities are converted into continuous sentiment scores, aggregated by stock and signal date, and aligned with next-session returns over one-, two-, three-, and five-day horizons. All seven downstream models produce positive but small mean rank information coefficients at the one-day horizon; the largest is 0.0143 for FinBERT. None of the 28 model--horizon tests remains significant after Newey--West inference and false-discovery-rate correction. Portfolio results likewise fail to establish a robust advantage for the best-performing classifiers. The findings show that QLoRA is effective for financial sentiment adaptation, while also documenting a clear gap between classification accuracy and tradable cross-sectional signals.",
+      "published": "2026-08-04T19:57:40Z",
+      "updated": "2026-08-04T19:57:40Z",
+      "paper_url": "http://arxiv.org/abs/2608.04200v1",
+      "pdf_url": "https://arxiv.org/pdf/2608.04200v1",
+      "categories": [
+        "q-fin.MF",
+        "cs.LG"
+      ],
+      "seed_topic": "financial_ml_text",
+      "from_window_search": true,
+      "matches": [
+        {
+          "topic_id": "financial_ml_text",
+          "topic_name": "金融机器学习与文本数据",
+          "score": 0.88,
+          "level": "high",
+          "reason": "AI 判定：LLM金融情感与收益可预测性，真实新闻数据实证，贴合文本+预测；关键词命中：financial text、financial sentiment",
+          "keyword_hits": [
+            "financial text",
+            "financial sentiment"
+          ],
+          "mechanical_score": 0.33,
+          "llm_score": 88.0,
+          "llm_source": "llm",
+          "applied": true,
+          "llm_reason": "直接涉及金融文本情感、大语言模型与收益预测，契合文本数据与机器学习方向。"
+        }
+      ],
+      "best_match": {
+        "topic_id": "financial_ml_text",
+        "topic_name": "金融机器学习与文本数据",
+        "score": 0.88,
+        "level": "high",
+        "reason": "$\\text{AI}$ 判定：$\\text{LLM}$金融情感与收益可预测性，真实新闻数据实证，贴合文本+预测；关键词命中：financial text、financial sentiment",
+        "keyword_hits": [
+          "financial text",
+          "financial sentiment"
+        ],
+        "mechanical_score": 0.33,
+        "llm_score": 88.0,
+        "llm_source": "llm",
+        "applied": true,
+        "llm_reason": "直接涉及金融文本情感、大语言模型与收益预测，契合文本数据与机器学习方向。"
+      },
+      "first_seen_at": "2026-11-27T09:19:46.470690+00:00",
+      "last_seen_at": "2026-11-27T09:19:46.470690+00:00",
+      "retained_from_previous_run": false,
+      "weekly_period": "2026-W48",
+      "is_new_this_week": true,
+      "chinese_summary": {
+        "problem": "金融情感分类器通常以人工标注为评价标准，但摘要指出，强的语言表现并不必然意味着经济上有用的收益可预测性；本研究通过两个实验把这两个问题分开考察。",
+        "method": "首先，从五个金融文本数据集构建统一的三分类基准，比较 $\\text{TF}$--$\\text{IDF}$ Naive Bayes、现成的 $\\text{FinBERT}$ 与 Financial-$\\text{RoBERTa}$ 编码器、零样本 Qwen2.5-$7$B，以及经 $\\text{QLoRA}$ 适配的 Qwen2.5-$7$B、$\\text{LLaMA3}$-$8$B 和 Mistral-$7$B 模型。其次，在一个时间上分离的 $2019$ 年 Benzinga 样本上评估经济有效性，该样本包含 $10{,}637$ 条唯一标题和 $13{,}115$ 条标题--股票观测，股票池为固定的 S\\&P~$100$；模型概率被转换为连续情感得分，按股票和信号日期聚合，并与一日、两日、三日和五日持有期的下一交易时段收益对齐。",
+        "innovation": "构建了来自五个金融文本数据集的统一三分类基准，并在同一基准上比较 $\\text{TF}$--$\\text{IDF}$ Naive Bayes、$\\text{FinBERT}$、Financial-$\\text{RoBERTa}$、零样本 Qwen2.5-$7$B 与 $\\text{QLoRA}$ 适配的 Qwen2.5-$7$B、$\\text{LLaMA3}$-$8$B、Mistral-$7$B；同时把分类评价与经济有效性评价分离，在时间上分离的 $2019$ 年 Benzinga 样本上检验分类器概率与下一交易时段收益的关联。",
+        "conclusion": "Mistral-$7$B 取得最佳测试准确率（$0.8840$）和宏平均 F1（$0.8771$），$\\text{QLoRA}$ 将 Qwen2.5 的宏平均 F1 从 $0.7274$ 提升到 $0.8615$；在一天持有期上，全部七个下游模型都产生为正但很小的平均秩信息系数，最大为 $\\text{FinBERT}$ 的 $0.0143$，而在 Newey--West 推断与错误发现率校正后，$28$ 个模型--持有期检验均不显著，组合结果同样未能为表现最好的分类器建立稳健优势。",
+        "abstract_zh": "金融情感分类器通常以人工标注为评价标准，但强的语言表现并不必然意味着经济上有用的收益可预测性。本研究通过两个实验把这两个问题分开考察。首先，我们从五个金融文本数据集构建一个统一的三分类基准，并比较 $\\text{TF}$--$\\text{IDF}$ Naive Bayes、现成的 $\\text{FinBERT}$ 与 Financial-$\\text{RoBERTa}$ 编码器、零样本 Qwen2.5-$7$B，以及经 $\\text{QLoRA}$ 适配的 Qwen2.5-$7$B、$\\text{LLaMA3}$-$8$B 和 Mistral-$7$B 模型。Mistral-$7$B 取得最佳测试准确率（$0.8840$）和宏平均 F1（$0.8771$），而 $\\text{QLoRA}$ 将 Qwen2.5 的宏平均 F1 从 $0.7274$ 提升到 $0.8615$。逆频率类别加权损失并未改善 Qwen2.5。其次，我们在一个时间上分离的 $2019$ 年 Benzinga 样本上评估经济有效性，该样本包含 $10{,}637$ 条唯一标题和 $13{,}115$ 条标题--股票观测，股票池为固定的 S\\&P~$100$。模型概率被转换为连续情感得分，按股票和信号日期聚合，并与一日、两日、三日和五日持有期的下一交易时段收益对齐。全部七个下游模型在一天持有期上都产生为正但很小的平均秩信息系数；最大为 $\\text{FinBERT}$ 的 $0.0143$。在 Newey--West 推断与错误发现率校正后，$28$ 个模型--持有期检验均不显著。组合结果同样未能为表现最好的分类器建立稳健优势。这些发现表明，$\\text{QLoRA}$ 对金融情感适配是有效的，同时也记录了分类准确率与可交易横截面信号之间的明显差距。",
+        "evidence": "All seven downstream models produce positive but small mean rank information coefficients at the one-day horizon; the largest is 0.0143 for FinBERT.",
+        "why_relevant": "直接涉及金融文本情感、大语言模型与收益预测，契合文本数据与机器学习方向。",
+        "v": 4
+      }
     },
     {
       "id": "2603.27458v1",
@@ -2640,7 +3040,7 @@
       "last_seen_at": "2026-11-17T07:47:10.761289+00:00",
       "retained_from_previous_run": true,
       "weekly_period": "2026-W47",
-      "is_new_this_week": true,
+      "is_new_this_week": false,
       "chinese_summary": {
         "problem": "论文要解决的是市场微观结构研究中缺乏可复现研究框架的问题，该框架需要把确定性的限价订单簿模拟器与随机订单流结合起来。",
         "method": "论文将确定性的 C++ 限价订单簿（$\\text{LOB}$）模拟器与由多元标记 Hawkes 过程生成的随机订单流相结合。论文为线性与非线性 Hawkes 模型给出完整的稳定性与遍历性证明，实现时间重标度与拟合优度诊断，并在 Binance $\\text{BTCUSDT}$ 与 $\\text{LOBSTER}$ $\\text{AAPL}$ 数据集上校准指数核与幂律核。",
@@ -2713,7 +3113,7 @@
       "last_seen_at": "2026-11-17T07:47:10.761289+00:00",
       "retained_from_previous_run": true,
       "weekly_period": "2026-W47",
-      "is_new_this_week": true,
+      "is_new_this_week": false,
       "chinese_summary": {
         "problem": "局部投影广泛用于脉冲响应分析，但贝叶斯方法因缺少似然函数而面临挑战；现有方法依赖伪似然，常导致后验校准不佳。",
         "method": "提出基于拉普拉斯型估计量的准贝叶斯方法，其中准似然使用广义矩条件构造。该方法避免严格的分布假设，确保良好校准的推断，并支持同时可信带；此外可自然扩展到工具变量方法。",
@@ -2789,7 +3189,7 @@
       "last_seen_at": "2026-11-17T07:47:10.761289+00:00",
       "retained_from_previous_run": true,
       "weekly_period": "2026-W47",
-      "is_new_this_week": true,
+      "is_new_this_week": false,
       "chinese_summary": {
         "problem": "论文要解决的问题是提升全球股票市场波动率预测的准确性和实际效用。",
         "method": "模型采用时空图神经网络架构来捕捉波动率溢出效应，即一个市场的冲击通过相互关联的全球经济传播到其他市场。通过计算波动率溢出指数将波动率网络描绘为图，模型有效地反映了所选股票市场指数的波动率动态。",
@@ -2878,7 +3278,7 @@
       "last_seen_at": "2026-11-17T07:47:10.761289+00:00",
       "retained_from_previous_run": true,
       "weekly_period": "2026-W47",
-      "is_new_this_week": true,
+      "is_new_this_week": false,
       "chinese_summary": {
         "problem": "论文要解决的问题是对系统性风险测度给出统一的渐近处理，即在极端系统性灾难条件下分析个体损失。",
         "method": "论文首先将系统性风险测度分为基于 $\\text{VaR}$ 与基于 expectile 的两族；其次考虑服从多元 Sarmanov 分布、且共同边际分布具有二阶正则变差的多元损失系统，以刻画相互依赖的重尾风险；在该设定下为两族系统性风险测度给出二阶渐近结果。",
@@ -3738,26 +4138,36 @@
     "2510.08085v1": "2026-11-17T07:47:10.761289+00:00",
     "2503.20249v4": "2026-11-17T07:47:10.761289+00:00",
     "2409.15320v3": "2026-11-17T07:47:10.761289+00:00",
-    "2404.18029v2": "2026-11-17T07:47:10.761289+00:00"
+    "2404.18029v2": "2026-11-17T07:47:10.761289+00:00",
+    "id:2606.20145v2": "2026-11-27T09:19:46.470690+00:00",
+    "t:volatilityforecastswithmarkettrends": "2026-11-27T09:19:46.470690+00:00",
+    "id:2411.17136v3": "2026-11-27T09:19:46.470690+00:00",
+    "t:financialvolatilityandriskforecastingincorporatingalargernumberofrealizedmeasures": "2026-11-27T09:19:46.470690+00:00",
+    "id:2607.05291v2": "2026-11-27T09:19:46.470690+00:00",
+    "t:forecastingrealizedvolatilitywithtimeseriesfoundationmodelsacomparisonwitheconometricbenchmarks": "2026-11-27T09:19:46.470690+00:00",
+    "id:2611.28524v1": "2026-11-27T09:19:46.470690+00:00",
+    "t:modelingjointtailriskanddependenceforcryptocurrenciesviaacopulabasedsemiparametricframework": "2026-11-27T09:19:46.470690+00:00",
+    "id:2608.04200v1": "2026-11-27T09:19:46.470690+00:00",
+    "t:fromfinancialsentimentclassificationtoreturnpredictabilityaqlorabenchmarkoflargelanguagemodels": "2026-11-27T09:19:46.470690+00:00"
   },
-  "weekly_period": "2026-W47",
+  "weekly_period": "2026-W48",
   "stats": {
-    "candidate_paper_count": 154,
-    "daily_candidate_paper_count": 154,
+    "candidate_paper_count": 123,
+    "daily_candidate_paper_count": 123,
     "conference_candidate_paper_count": 0,
-    "raw_daily_candidate_count": 276,
-    "window_search_candidate_count": 200,
-    "daily_outside_cutoff_count": 21,
+    "raw_daily_candidate_count": 273,
+    "window_search_candidate_count": 198,
+    "daily_outside_cutoff_count": 10,
     "daily_backfill_days": 14,
-    "daily_backfill_candidate_count": 9,
+    "daily_backfill_candidate_count": 6,
     "daily_backfill_added_count": 0,
     "screen_mode": "llm",
-    "screened_paper_count": 276,
+    "screened_paper_count": 273,
     "min_daily_papers": 10,
-    "filtered_low_relevance_count": 113,
+    "filtered_low_relevance_count": 144,
     "days": 7,
     "collection_mode": "incremental",
-    "collection_cutoff_iso": "2026-11-17T08:33:01.266374+00:00",
+    "collection_cutoff_iso": "2026-11-20T07:54:42.226933+00:00",
     "max_per_topic": 25,
     "max_new_papers": 60,
     "max_new_conference_papers": 50,
@@ -3802,23 +4212,23 @@
     "conference_arxiv_enrichment_succeeded": 0,
     "conference_arxiv_enrichment_skipped": 0,
     "conference_arxiv_enrichment_last_error": "",
-    "paper_count": 42,
+    "paper_count": 47,
     "new_paper_count": 60,
-    "weekly_period": "2026-W47",
+    "weekly_period": "2026-W48",
     "period_new_count": 5,
-    "weekly_new_count": 0,
-    "weekly_new_quota": 0,
+    "weekly_new_count": 5,
+    "weekly_new_quota": 5,
     "weekly_new_total": 10,
     "kept_previous_count": 42,
-    "display_count": 42,
-    "archive_count": 42,
+    "display_count": 47,
+    "archive_count": 47,
     "dropped_from_display_count": 0,
-    "duplicate_candidate_count": 24,
-    "fresh_candidate_count": 31,
-    "target_school_paper_count": 2,
+    "duplicate_candidate_count": 18,
+    "fresh_candidate_count": 41,
+    "target_school_paper_count": 3,
     "max_stored_papers": 1200,
     "max_data_bytes": 12582912,
-    "data_bytes": 300055,
+    "data_bytes": 334855,
     "storage_trimmed_count": 0,
     "storage_trimmed_by_level": {
       "high": 0,
