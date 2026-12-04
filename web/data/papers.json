@@ -1,6 +1,6 @@
 {
-  "generated_at": "Fri, 27 Nov 2026 09:19:46 +0000",
-  "generated_at_iso": "2026-11-27T09:19:46.470690+00:00",
+  "generated_at": "Fri, 04 Dec 2026 13:29:44 +0000",
+  "generated_at_iso": "2026-12-04T13:29:44.428510+00:00",
   "config_source": "file",
   "data_kind": "daily",
   "topics": [
@@ -822,9 +822,9 @@
       },
       "first_seen_at": "2026-11-27T09:19:46.470690+00:00",
       "last_seen_at": "2026-11-27T09:19:46.470690+00:00",
-      "retained_from_previous_run": false,
+      "retained_from_previous_run": true,
       "weekly_period": "2026-W48",
-      "is_new_this_week": true,
+      "is_new_this_week": false,
       "chinese_summary": {
         "problem": "论文要解决的问题是：如何通过考虑金融市场当前趋势来改进波动率预测。",
         "method": "论文将当前趋势强度的二次多项式作为解释因子纳入模型，并称该因子可提升从基于 $\\text{EWMA}$ 的线性模型、$\\text{GARCH}$ 模型、基于极差的模型到随机波动率模型等广泛波动率模型的预测能力；结果基于对三十年日度期货价格的稳健统计分析，覆盖股票、债券、外汇和商品市场。",
@@ -993,9 +993,9 @@
       },
       "first_seen_at": "2026-11-27T09:19:46.470690+00:00",
       "last_seen_at": "2026-11-27T09:19:46.470690+00:00",
-      "retained_from_previous_run": false,
+      "retained_from_previous_run": true,
       "weekly_period": "2026-W48",
-      "is_new_this_week": true,
+      "is_new_this_week": false,
       "chinese_summary": {
         "problem": "标准 Realized $\\text{GARCH}$ 模型通常只依赖单一已实现测度，而高频数据已催生出众多已实现波动率测度，因此需要解决如何在 Realized $\\text{GARCH}$ 框架内纳入多个已实现测度信息的问题。",
         "method": "论文在 Realized $\\text{GARCH}$ 框架下提出三种方法：一是自编码器增强的 Realized $\\text{GARCH}$ 模型，通过非线性降维构造合成已实现测度；二是线性加权 Realized $\\text{GARCH}$ 模型，联合估计凸聚合权重与模型参数；三是基于简约 Beta 权重函数的函数加权 Realized $\\text{GARCH}$ 模型。实证使用 $29$ 个国际股票指数约 $22$ 年的数据，评估波动率、Value-at-Risk 与 Expected Shortfall 预测。",
@@ -1330,9 +1330,9 @@
       },
       "first_seen_at": "2026-11-27T09:19:46.470690+00:00",
       "last_seen_at": "2026-11-27T09:19:46.470690+00:00",
-      "retained_from_previous_run": false,
+      "retained_from_previous_run": true,
       "weekly_period": "2026-W48",
-      "is_new_this_week": true,
+      "is_new_this_week": false,
       "chinese_summary": {
         "problem": "论文要解决的问题是：在零样本设定下，时间序列基础模型（$\\text{TSFMs}$）能否在已实现波动率预测上超越计量经济学基准模型。",
         "method": "论文比较了九个在零样本设定下使用的时间序列基础模型与八个计量经济学模型（包括异质自回归（$\\text{HAR}$）族）。使用 $\\text{VOLARE}$ 数据集，对股票、货币和期货中的 $50$ 个资产的已实现波动率进行提前 $1$ 天、$5$ 天和 $22$ 天的预测，并用成对检验和多模型检验比较预测结果。",
@@ -1828,9 +1828,9 @@
       },
       "first_seen_at": "2026-11-27T09:19:46.470690+00:00",
       "last_seen_at": "2026-11-27T09:19:46.470690+00:00",
-      "retained_from_previous_run": false,
+      "retained_from_previous_run": true,
       "weekly_period": "2026-W48",
-      "is_new_this_week": true,
+      "is_new_this_week": false,
       "chinese_summary": {
         "problem": "论文要解决的问题是：在建模跨资产尾部相依性的同时，联合预测在险价值（$\\text{VaR}$）与预期损失（$\\text{ES}$）。",
         "method": "论文提出一个基于 Copula 的贝叶斯双变量半参数框架。边际动态用四种 $\\text{ES}$-$\\text{CAViaR}$ 型模型设定，其中包括引入 Rogers-Satchell 与 Garman-Klass 波动率测度的扩展；为构造 Copula 输入，使用依赖于边际参数的标准化残差的经验秩，从而在不需要完全指定边际分布的情况下，把边际尾部动态与相依性建模联系起来。论文考虑 Clayton 与 $\\text{BB1}$ Copula，并用自适应马尔可夫链蒙特卡洛方法进行估计与联合尾部风险预测。",
@@ -1840,7 +1840,27 @@
         "evidence": "Rolling copula estimates also reveal time-varying asymmetry in Bitcoin-Ethereum tail dependence, with lower-tail dependence remaining higher than upper-tail dependence for most of the period.",
         "why_relevant": "直接涉及 $\\text{VaR}$/$\\text{ES}$ 联合预测、Copula 尾部相依与加密货币尾部风险，契合研究方向。",
         "v": 4
-      }
+      },
+      "author_institutions": [
+        {
+          "name": "Cathy W. S. Chen",
+          "insts": [
+            "Feng Chia University"
+          ]
+        },
+        {
+          "name": "Takaaki Koike",
+          "insts": [
+            "Hitotsubashi University"
+          ]
+        },
+        {
+          "name": "Aaron E. P. Lin",
+          "insts": [
+            "Feng Chia University"
+          ]
+        }
+      ]
     },
     {
       "id": "2611.15619v1",
@@ -2635,9 +2655,9 @@
       },
       "first_seen_at": "2026-11-27T09:19:46.470690+00:00",
       "last_seen_at": "2026-11-27T09:19:46.470690+00:00",
-      "retained_from_previous_run": false,
+      "retained_from_previous_run": true,
       "weekly_period": "2026-W48",
-      "is_new_this_week": true,
+      "is_new_this_week": false,
       "chinese_summary": {
         "problem": "金融情感分类器通常以人工标注为评价标准，但摘要指出，强的语言表现并不必然意味着经济上有用的收益可预测性；本研究通过两个实验把这两个问题分开考察。",
         "method": "首先，从五个金融文本数据集构建统一的三分类基准，比较 $\\text{TF}$--$\\text{IDF}$ Naive Bayes、现成的 $\\text{FinBERT}$ 与 Financial-$\\text{RoBERTa}$ 编码器、零样本 Qwen2.5-$7$B，以及经 $\\text{QLoRA}$ 适配的 Qwen2.5-$7$B、$\\text{LLaMA3}$-$8$B 和 Mistral-$7$B 模型。其次，在一个时间上分离的 $2019$ 年 Benzinga 样本上评估经济有效性，该样本包含 $10{,}637$ 条唯一标题和 $13{,}115$ 条标题--股票观测，股票池为固定的 S\\&P~$100$；模型概率被转换为连续情感得分，按股票和信号日期聚合，并与一日、两日、三日和五日持有期的下一交易时段收益对齐。",
@@ -4148,26 +4168,31 @@
     "id:2611.28524v1": "2026-11-27T09:19:46.470690+00:00",
     "t:modelingjointtailriskanddependenceforcryptocurrenciesviaacopulabasedsemiparametricframework": "2026-11-27T09:19:46.470690+00:00",
     "id:2608.04200v1": "2026-11-27T09:19:46.470690+00:00",
-    "t:fromfinancialsentimentclassificationtoreturnpredictabilityaqlorabenchmarkoflargelanguagemodels": "2026-11-27T09:19:46.470690+00:00"
+    "t:fromfinancialsentimentclassificationtoreturnpredictabilityaqlorabenchmarkoflargelanguagemodels": "2026-11-27T09:19:46.470690+00:00",
+    "2606.20145v2": "2026-11-27T09:19:46.470690+00:00",
+    "2411.17136v3": "2026-11-27T09:19:46.470690+00:00",
+    "2607.05291v2": "2026-11-27T09:19:46.470690+00:00",
+    "2611.28524v1": "2026-11-27T09:19:46.470690+00:00",
+    "2608.04200v1": "2026-11-27T09:19:46.470690+00:00"
   },
-  "weekly_period": "2026-W48",
+  "weekly_period": "2026-W49",
   "stats": {
-    "candidate_paper_count": 123,
-    "daily_candidate_paper_count": 123,
+    "candidate_paper_count": 0,
+    "daily_candidate_paper_count": 0,
     "conference_candidate_paper_count": 0,
-    "raw_daily_candidate_count": 273,
-    "window_search_candidate_count": 198,
-    "daily_outside_cutoff_count": 10,
+    "raw_daily_candidate_count": 0,
+    "window_search_candidate_count": 0,
+    "daily_outside_cutoff_count": 0,
     "daily_backfill_days": 14,
-    "daily_backfill_candidate_count": 6,
+    "daily_backfill_candidate_count": 0,
     "daily_backfill_added_count": 0,
     "screen_mode": "llm",
-    "screened_paper_count": 273,
+    "screened_paper_count": 0,
     "min_daily_papers": 10,
-    "filtered_low_relevance_count": 144,
+    "filtered_low_relevance_count": 0,
     "days": 7,
     "collection_mode": "incremental",
-    "collection_cutoff_iso": "2026-11-20T07:54:42.226933+00:00",
+    "collection_cutoff_iso": "2026-11-27T09:19:46.470690+00:00",
     "max_per_topic": 25,
     "max_new_papers": 60,
     "max_new_conference_papers": 50,
@@ -4185,15 +4210,16 @@
     "source_stats": {
       "arXiv": {
         "type": "arxiv",
-        "successful_fetches": 5,
-        "failed_fetches": 0
+        "successful_fetches": 0,
+        "failed_fetches": 5,
+        "last_error": "HTTP Error 429: Unknown Error"
       }
     },
     "llm_enabled": true,
     "llm_concurrency": 2,
     "recent_history_days": 45,
-    "successful_fetches": 5,
-    "failed_fetches": 0,
+    "successful_fetches": 0,
+    "failed_fetches": 5,
     "successful_conference_fetches": 0,
     "failed_conference_fetches": 0,
     "skipped_cached_conference_years": 0,
@@ -4213,22 +4239,22 @@
     "conference_arxiv_enrichment_skipped": 0,
     "conference_arxiv_enrichment_last_error": "",
     "paper_count": 47,
-    "new_paper_count": 60,
-    "weekly_period": "2026-W48",
-    "period_new_count": 5,
-    "weekly_new_count": 5,
+    "new_paper_count": 0,
+    "weekly_period": "2026-W49",
+    "period_new_count": 0,
+    "weekly_new_count": 0,
     "weekly_new_quota": 5,
     "weekly_new_total": 10,
-    "kept_previous_count": 42,
+    "kept_previous_count": 47,
     "display_count": 47,
     "archive_count": 47,
     "dropped_from_display_count": 0,
-    "duplicate_candidate_count": 18,
-    "fresh_candidate_count": 41,
+    "duplicate_candidate_count": 0,
+    "fresh_candidate_count": 0,
     "target_school_paper_count": 3,
     "max_stored_papers": 1200,
     "max_data_bytes": 12582912,
-    "data_bytes": 334855,
+    "data_bytes": 335593,
     "storage_trimmed_count": 0,
     "storage_trimmed_by_level": {
       "high": 0,
